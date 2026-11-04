@@ -38,3 +38,28 @@ dist/
 
 # macOS / OS Metadata
 .DS_Store
+<<<<<<< HEAD
+=======
+
+# --- Sovereign Auto-Save Sieve (Auto-Managed) ---
+env/
+node_modules/
+target/
+.mypy_cache/
+dist/build-cache/
+*.kmx
+*.kmb
+*.safetensors
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.h5
+*.log
+logs/
+!.env.example
+.kaggle/
+oauth_creds.json
+*secret*.json
+*credentials*.json
+>>>>>>> 5df54a6 (chore(autosave): milestone:private-first-autosave-vault [29 files: .gitignore, README.md, config.py, dashboard/__init__.py (+25 more)])
