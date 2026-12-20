@@ -42,10 +42,10 @@ Inspect the root cause, fragile workarounds, proposed software wedge, and verbat
 python3 teleos.py show cluster_1_ai-workflows
 ```
 
-### 4. Export Ready-to-Code Build Blueprint
-Generate an actionable engineering specification and scaffold a runnable starter project:
+### 4. Scaffold a Starter Solution Project
+Generate a concrete runnable starter project (`README.md`, `solution.py`, `test_solution.py`) from a discovered problem cluster:
 ```bash
-python3 teleos.py blueprint cluster_1_ai-workflows
+python3 teleos.py scaffold cluster_1_ai-workflows
 ```
 
 ### 5. Launch the Interactive Cognitive Substrate
