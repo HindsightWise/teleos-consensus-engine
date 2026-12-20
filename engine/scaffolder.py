@@ -10,11 +10,7 @@ from typing import Dict, Any
 
 class ProjectScaffolder:
     def __init__(self, target_base_dir: Path = None):
-<<<<<<< HEAD
         self.target_base_dir = target_base_dir or Path.home() / ".gemini" / "antigravity" / "scratch"
-=======
-        self.target_base_dir = target_base_dir or Path("/Users/zerbytheboss/.gemini/antigravity/scratch")
->>>>>>> 5df54a6 (chore(autosave): milestone:private-first-autosave-vault [29 files: .gitignore, README.md, config.py, dashboard/__init__.py (+25 more)])
 
     def _slugify(self, title: str) -> str:
         clean = re.sub(r"[^a-zA-Z0-9\s\-]", "", title).lower()
